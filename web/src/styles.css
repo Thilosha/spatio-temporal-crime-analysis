@@ -1,0 +1,6 @@
+html, body, #root { height: 100%; margin: 0; }
+.app { display: flex; flex-direction: column; height: 100%; }
+.topbar { background: #111; color: #fff; padding: 8px 12px; }
+.layout { display: grid; grid-template-columns: 2fr 1fr; gap: 12px; padding: 12px; flex: 1; }
+.mapcol { min-height: 600px; }
+.sidecol { display: flex; flex-direction: column; gap: 12px; }
